@@ -155,13 +155,3 @@ A entrega cumpre 100% dos requisitos da atividade.
 Gustavo Rodrigues
 2025
 
-
----
-
-# ✅ Agora só falta uma coisa:
-
-📌 **Envie aqui o link do repositório GitHub** quando criar que eu reviso e deixo perfeito.
-
-Quer que eu gere também um `.gitignore` adequado?
-
-Você disse:
