@@ -1,3 +1,4 @@
+📄 README.md (PRONTO PARA O GITHUB)
 # 🧮 Sistema de Cálculo de Salário Líquido + Testes Automatizados (Cypress)
 
 Este projeto tem como objetivo calcular o **salário líquido** de um trabalhador brasileiro aplicando corretamente os descontos de **INSS** e **IRRF**, seguindo as regras vigentes.  
@@ -18,6 +19,8 @@ A ferramenta de automação utilizada foi o **Cypress**, devido a:
 ---
 
 ## 📁 2. Estrutura do Projeto
+
+
 
 projeto-salario-liquido/
 │
@@ -40,6 +43,7 @@ projeto-salario-liquido/
 ├── package.json
 ├── README.md
 
+
 ---
 
 ## ⚙️ 3. Como Rodar o Projeto
@@ -49,18 +53,20 @@ No terminal:
 
 ```bash
 npm install
+```
 
-### 📌 Rodar o projeto (live server)
+📌 Rodar o projeto (live server)
 
 Abra com extensão Live Server ou rode:
 
 npx http-server ./src -p 5500
 
+
 A aplicação ficará disponível em:
 
 http://localhost:5500
 
-### 🧪 4. Como Rodar os Testes
+🧪 4. Como Rodar os Testes
 ▶️ Com interface do Cypress:
 npx cypress open
 
@@ -73,7 +79,7 @@ As evidências (screenshots e vídeos) serão geradas automaticamente em:
 /report/screenshots/
 /cypress/videos/
 
-### 📝 5. Casos de Teste Automatizados
+📝 5. Casos de Teste Automatizados
 CT01 – Salário Baixo
 
 Entrada: R$ 1.500
@@ -100,7 +106,7 @@ Sistema deve exibir mensagem de erro
 
 Todos os testes utilizam entradas dinâmicas, permitindo qualquer valor numérico dentro da faixa.
 
-### 📊 6. Relatório de Execução
+📊 6. Relatório de Execução
 
 O relatório completo contendo:
 
@@ -115,7 +121,7 @@ Está disponível em PDF:
 
 (ou substitua pelo link do GitHub caso necessário)
 
-### 📷 7. Evidências (screenshots)
+📷 7. Evidências (screenshots)
 
 As imagens capturadas durante a execução automática estão em:
 
@@ -130,7 +136,7 @@ Captura de tela 2025-12-11 233716.png
 
 Captura de tela 2025-12-11 233831.png
 
-### 🚀 8. Conclusão
+🚀 8. Conclusão
 
 Este projeto demonstra:
 
@@ -144,7 +150,7 @@ Geração de relatório e evidências para comprovação da execução
 
 A entrega cumpre 100% dos requisitos da atividade.
 
-### 👨‍💻 Autor
+👨‍💻 Autor
 
 Gustavo Rodrigues
 2025
@@ -157,3 +163,5 @@ Gustavo Rodrigues
 📌 **Envie aqui o link do repositório GitHub** quando criar que eu reviso e deixo perfeito.
 
 Quer que eu gere também um `.gitignore` adequado?
+
+Você disse:
